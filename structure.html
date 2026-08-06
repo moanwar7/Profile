@@ -3,70 +3,125 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohamed Anwar | Profile</title>
+    <title>Mohamed Anwar | Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <div class="card">
+    <div class="container">
 
-        <h1 id="name"></h1>
-        <h2 id="college"></h2>
-        <h3 id="major"></h3>
+        <!-- Header -->
 
-        <hr>
+        <header class="header">
 
-        <div class="info">
-            <p id="phone"></p>
-            <p id="email"></p>
-            <p id="location"></p>
-        </div>
+            <h1 id="name"></h1>
 
-        <h3>Interests</h3>
+            <h2 id="college"></h2>
 
-        <ul id="interests"></ul>
+            <h3 id="major"></h3>
 
-        <h3>About Me</h3>
+        </header>
 
-        <p id="message"></p>
+        <!-- Contact -->
 
-        <h3>Connect with Me</h3>
+        <section class="section">
 
-        <p id="github"></p>
-        <p id="linkedin"></p>
+            <h2>Contact Information</h2>
+
+            <div class="contact-info">
+
+                <p id="phone"></p>
+
+                <p id="email"></p>
+
+                <p id="location"></p>
+
+            </div>
+
+        </section>
+
+        <!-- About -->
+
+        <section class="section">
+
+            <h2>About Me</h2>
+
+            <p id="message"></p>
+
+        </section>
+
+        <!-- Interests -->
+
+        <section class="section">
+
+            <h2>Areas of Interest</h2>
+
+            <ul id="interests"></ul>
+
+        </section>
+
+        <!-- Education -->
+
+        <section class="section">
+
+            <h2>Education</h2>
+
+            <div class="card">
+
+                <h3>Bachelor of Engineering</h3>
+
+                <p><strong>Major:</strong> Mechatronics Engineering</p>
+
+                <p><strong>University:</strong> Mansoura University</p>
+
+                <p><strong>Expected Graduation:</strong> July 2028</p>
+
+                <p><strong>GPA:</strong> 3.35 / 4.0</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>English Language Program</h3>
+
+                <p><strong>Institution:</strong> The American University in Cairo (AUC)</p>
+
+                <p><strong>Level:</strong> B1</p>
+
+            </div>
+
+        </section>
+
+        <!-- Skills -->
+
+        <section class="section">
+
+            <h2>Technical Skills</h2>
+
+            <div id="skills" class="skills-container"></div>
+
+        </section>
+
+        <!-- Social -->
+
+        <section class="section">
+
+            <h2>Connect With Me</h2>
+
+            <div class="social-links">
+
+                <p id="github"></p>
+
+                <p id="linkedin"></p>
+
+            </div>
+
+        </section>
 
     </div>
-<hr>
 
-<section class="cv-section">
-
-    <h2>Education</h2>
-
-    <div class="education-card">
-        <h3>Bachelor of Engineering – Mechatronics Engineering</h3>
-        <p>Mansoura University</p>
-        <p>Expected Graduation: July 2028</p>
-        <p>GPA: 3.35 / 4.0</p>
-    </div>
-
-    <div class="education-card">
-        <h3>English Language Program</h3>
-        <p>The American University in Cairo (AUC)</p>
-        <p>English Level: B1</p>
-    </div>
-
-</section>
-
-<hr>
-
-<section class="cv-section">
-
-    <h2>Technical Skills</h2>
-
-    <div id="skills"></div>
-
-</section>
     <script src="logic.js"></script>
 
 </body>

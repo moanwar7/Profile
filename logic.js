@@ -40,3 +40,27 @@ document.getElementById("github").textContent =
 
 document.getElementById("linkedin").textContent =
     "LinkedIn: https://www.linkedin.com/in/mohamed-anwer2/";
+const skills = [
+    "SolidWorks",
+    "C Programming",
+    "Arduino",
+    "Embedded Systems",
+    "MATLAB",
+    "Microsoft Office",
+    "Canva",
+    "Video Editing"
+];
+
+const skillsContainer = document.getElementById("skills");
+
+skills.forEach(skill => {
+
+    const box = document.createElement("div");
+
+    box.className = "skill";
+
+    box.textContent = skill;
+
+    skillsContainer.appendChild(box);
+
+});    

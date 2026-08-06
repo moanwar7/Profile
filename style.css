@@ -51,3 +51,37 @@ li {
     font-weight: bold;
     color: #1565c0;
 }
+.cv-section {
+    margin-top: 35px;
+}
+
+.education-card {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.education-card h3 {
+    text-align: left;
+    color: #1565c0;
+}
+
+.education-card p {
+    margin: 5px 0;
+}
+
+#skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.skill {
+    background: #1565c0;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}

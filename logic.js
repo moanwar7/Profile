@@ -36,7 +36,7 @@ document.getElementById("message").textContent =
     "I am excited to begin my training in the Internet of Things (IoT) track at Samsung Innovation Campus (SIC 801). I look forward to learning new technologies, improving my technical skills, and gaining practical experience that will help me build a successful career in Mechatronics and IoT.";
 
 document.getElementById("github").textContent =
-    "GitHub: github.com/moanwar7";
+    "GitHub: https://github.com/moanwar7";
 
 document.getElementById("linkedin").textContent =
-    "LinkedIn: linkedin.com/in/mohamed-anwar";
+    "LinkedIn: https://www.linkedin.com/in/mohamed-anwer2/";
